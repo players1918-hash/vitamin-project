@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "question": "평소 피로감을 자주 느끼시나요?",
+    "type": "yesno",
+    "category": "피로",
+    "weight": 1
+  },
+  {
+    "id": 2,
+    "question": "수면의 질이 좋지 않다고 느끼나요?",
+    "type": "yesno",
+    "category": "수면",
+    "weight": 1
+  },
+  {
+    "id": 3,
+    "question": "집중력이 떨어지는 편인가요?",
+    "type": "yesno",
+    "category": "집중",
+    "weight": 1
+  },
+  {
+    "id": 4,
+    "question": "스트레스를 자주 받나요?",
+    "type": "yesno",
+    "category": "스트레스",
+    "weight": 1
+  },
+  {
+    "id": 5,
+    "question": "눈 피로가 자주 있나요?",
+    "type": "yesno",
+    "category": "눈",
+    "weight": 1
+  },
+  {
+    "id": 6,
+    "question": "소화가 잘 안 되는 편인가요?",
+    "type": "yesno",
+    "category": "소화",
+    "weight": 1
+  }
+]
